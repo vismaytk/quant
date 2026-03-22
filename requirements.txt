@@ -1,0 +1,29 @@
+# Core
+pandas>=2.0
+numpy>=1.24
+pydantic>=2.0
+pydantic-settings>=2.0
+python-dotenv>=1.0
+
+# Data Sources
+newsapi-python>=0.2.7
+praw>=7.7
+yfinance>=0.2.30
+
+# LLM
+google-generativeai>=0.5
+
+# Backtesting & Viz
+vectorbt>=0.26
+plotly>=5.18
+
+# Dashboard
+streamlit>=1.30
+
+# ML (Module 4)
+xgboost>=2.0
+lightgbm>=4.0
+scikit-learn>=1.3
+
+# Logging
+loguru>=0.7
